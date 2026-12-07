@@ -1,0 +1,16 @@
+name: JuegoApp
+options:
+  bundleIdPrefix: com.juego
+targets:
+  JuegoApp:
+    type: application
+    platform: iOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: JuegoApp
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.juego.appcachilaconquistadevanesa
+        INFOPLIST_FILE: JuegoApp/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_VERSION: "5.0"
